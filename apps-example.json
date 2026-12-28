@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "id": "quakewide-monitor",
+      "name": "QuakeWide Monitor",
+      "version": "0.001_OPENBETA_8",
+      "developer": "QuakeWide",
+      "category": "地震・防災",
+      "description": "地震情報、緊急地震速報、強震モニタを表示するアプリ"
+    }
+  ]
+}
