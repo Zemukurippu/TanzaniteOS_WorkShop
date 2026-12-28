@@ -6,7 +6,10 @@
       "version": "0.001_OPENBETA_8",
       "developer": "QuakeWide",
       "category": "地震・防災",
-      "description": "地震情報、緊急地震速報、強震モニタを表示するアプリ"
+      "description": "地震情報・緊急地震速報",
+      "download": "https://YOUR-HOST/QuakeWideMonitor.zip",
+      "launch": "https://YOUR-HOST/QuakeWideMonitor/index.html",
+      "sha256": "ZIPファイルのSHA-256（64桁の16進数）"
     }
   ]
 }
