@@ -4,12 +4,24 @@
       "id": "quakewide-monitor",
       "name": "QuakeWide Monitor",
       "version": "0.001_OPENBETA_8",
-      "developer": "QuakeWide",
+      "developer": "Tanzanite Project",
       "category": "地震・防災",
       "description": "地震情報・緊急地震速報",
       "download": "https://zemukurippu.github.io/TanzaniteOS_WorkShop/QuakeWideMonitor.zip",
       "launch": "https://zemukurippu.github.io/TanzaniteOS_WorkShop/QuakeWideMonitor/index.html",
       "sha256": "CE645AD50925EE150230EDF8F45DC7ADBBC8B00A2F8270D98D185FE837C7AE5A"
+    },
+
+    {
+      "id": "timer",
+      "name": "Timer",
+      "version": "1.0",
+      "developer": "Tanzanite Project",
+      "category": "日用品",
+      "description": "タイマー",
+      "download": "https://zemukurippu.github.io/TanzaniteOS_WorkShop/Timer.zip",
+      "launch": "https://zemukurippu.github.io/TanzaniteOS_WorkShop/Timer/Timer.html",
+      "sha256": "DFA677175A25C52D942176B2990781CDB30C8FD520E87AF5E11966EE9216FE4C"
     }
   ]
 }
